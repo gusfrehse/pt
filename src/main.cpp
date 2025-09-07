@@ -1,0 +1,7 @@
+#include <cstdio>
+
+int main(int, char**) {
+
+    printf("hello world!\n");
+    return 0;
+}
