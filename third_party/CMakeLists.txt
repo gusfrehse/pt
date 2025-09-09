@@ -1,7 +1,7 @@
 find_package(Vulkan REQUIRED)
 
 add_subdirectory(glm)
-add_subdirectory(vma)
+#add_subdirectory(vma)
 add_subdirectory(fastgltf)
 add_subdirectory(sdl EXCLUDE_FROM_ALL)
 add_subdirectory(vk-bootstrap)
